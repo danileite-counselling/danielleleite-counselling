@@ -887,7 +887,60 @@ footer a {
   .steps { gap: 1rem; }
   .step { min-width: 130px; }
 }
+
+/* COMMON QUESTIONS */
+.faq { padding: 4rem 2rem 5rem; background: var(--cream); }
+.faq-container { max-width: 720px; margin: 0 auto; }
+.faq-container h2 { font-family: 'Playfair Display', serif; font-size: 2rem; margin-bottom: 2rem; color: var(--text-dark); text-align: center; }
+.faq-item { background: var(--warm-white); border-radius: 14px; border: 1px solid rgba(168,181,160,0.12); box-shadow: var(--soft-shadow); margin-bottom: 0.8rem; padding: 0 1.4rem; }
+.faq-item summary { cursor: pointer; list-style: none; padding: 1.1rem 2rem 1.1rem 0; font-weight: 600; color: var(--text-dark); position: relative; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: "+"; position: absolute; right: 0; top: 50%; transform: translateY(-50%); color: var(--sage-dark); font-size: 1.3rem; font-weight: 400; }
+.faq-item[open] summary::after { content: "\2212"; }
+.faq-item p { color: var(--text-mid); padding-bottom: 1.2rem; line-height: 1.8; }
+.faq-cta { text-align: center; margin-top: 2rem; color: var(--text-mid); }
+.faq-cta a { color: var(--sage-dark); text-decoration: underline; }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is a counsellor the same as a therapist?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not exactly. Many people search for a therapist when what they want is someone to talk to in confidence during a difficult time. I am a professional counsellor registered with AssoCounseling in Italy, not a psychologist or psychotherapist. Counselling offers focused, short term support with the challenges of everyday life, such as adjusting to a new country, loneliness, relationships or a big transition. It does not involve diagnosing or treating mental health conditions. If you realise you would like longer term support, I will help you think about the right next step."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does online counselling work as well as meeting in person?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Research over the last decade has found online counselling to be broadly as effective as meeting face to face for many of the difficulties people bring. For expats it often works better: you can speak in the language that feels most natural, and you can keep working with the same person even if you move country."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens in the free 15 minute call?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It's a short conversation with no commitment and no pressure. You tell me a little about what's going on, and we both get a sense of whether we're a good fit. If you decide to go ahead, we agree a focus together in our first session."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which languages can we work in?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "English, Portuguese, French and Italian. Some clients switch language when they reach something that matters, and that's welcome."
+      }
+    }
+  ]
+}
+</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -1023,7 +1076,7 @@ footer a {
   <div class="learn-more-container">
     <div class="learn-more-header">
       <h2>Your Journey</h2>
-      <p>Whether you're curious about what counselling actually involves or wondering if I can help with what you're going through, you'll find answers here.</p>
+      <p>Looking for an English speaking therapist in Florence or online? Counselling may be what you need. Whether you're curious about what counselling actually involves or wondering if I can help with what you're going through, you'll find answers here.</p>
     </div>
 
     <!-- About Counselling -->
@@ -1228,6 +1281,32 @@ footer a {
       </div>
       <button type="submit" class="form-submit">Send Message</button>
     </form>
+  </div>
+</section>
+
+<!-- COMMON QUESTIONS -->
+<section class="faq" id="faq">
+  <div class="faq-container">
+    <h2>Common Questions</h2>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>Is a counsellor the same as a therapist?</summary>
+        <p>Not exactly. Many people search for a therapist when what they want is someone to talk to in confidence during a difficult time. I am a professional counsellor registered with AssoCounseling in Italy, not a psychologist or psychotherapist. Counselling offers focused, short term support with the challenges of everyday life, such as adjusting to a new country, loneliness, relationships or a big transition. It does not involve diagnosing or treating mental health conditions. If you realise you would like longer term support, I will help you think about the right next step.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Does online counselling work as well as meeting in person?</summary>
+        <p>Research over the last decade has found online counselling to be broadly as effective as meeting face to face for many of the difficulties people bring. For expats it often works better: you can speak in the language that feels most natural, and you can keep working with the same person even if you move country.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What happens in the free 15 minute call?</summary>
+        <p>It's a short conversation with no commitment and no pressure. You tell me a little about what's going on, and we both get a sense of whether we're a good fit. If you decide to go ahead, we agree a focus together in our first session.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Which languages can we work in?</summary>
+        <p>English, Portuguese, French and Italian. Some clients switch language when they reach something that matters, and that's welcome.</p>
+      </details>
+    </div>
+    <p class="faq-cta">Still have a question? <a href="#contact">Get in touch for a free 15 minute call.</a></p>
   </div>
 </section>
 
