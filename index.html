@@ -155,6 +155,12 @@ nav {
   font-style: italic;
   color: #3d5431;
 }
+.hero p.hero-sub {
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: #3d5431;
+  margin-bottom: 1.2rem;
+}
 .hero p {
   font-size: 1.1rem;
   color: #3a332d;
@@ -648,6 +654,10 @@ nav {
   margin-bottom: 2.5rem;
   font-size: 1.02rem;
 }
+.contact-container > p[lang="pt-BR"] {
+  margin-top: -1.5rem;
+  font-style: italic;
+}
 
 /* CONTACT FORM */
 .contact-form { text-align: left; }
@@ -924,6 +934,7 @@ footer a {
   <div class="hero-content">
     <p class="hero-tagline">The Expat Compass · Online counselling for expats</p>
     <h1>Everyone tells you how <em>lucky</em> you are. Nobody asks how you're really doing.</h1>
+    <p class="hero-sub">Online counselling for expats and international professionals, in English, Portuguese, French and Italian. Based in Florence, Italy, working with clients across Europe and beyond.</p>
     <p>I'm Danielle Leite. I've spent over 30 years living abroad, across four countries and four languages. I became a counsellor because I know what it's like, and because I wish someone had been there for me.</p>
     <div>
       <a href="#contact" class="btn">Book a Free Consultation</a>
@@ -975,7 +986,7 @@ footer a {
           <svg class="icon" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 6 3 6 3s6-1 6-3v-5"/></svg>
           <div class="credentials-text">
             <span class="credential">BA (Hons) Applied Social Sciences &amp; Psychology <em>United Kingdom</em></span>
-            <span class="credential">Master Triennale in Counseling <em>Italy</em></span>
+            <span class="credential">Master in Counselling <em>Italy</em></span>
             <span class="credential">Member of AssoCounseling Italy <em>REG-A3618-2026</em></span>
           </div>
         </div>
@@ -1016,7 +1027,7 @@ footer a {
     </div>
 
     <!-- About Counselling -->
-    <p class="card-group-label">About Counselling</p>
+    <h3 class="card-group-label">About Online Counselling</h3>
     <div class="card-grid card-grid-3">
       <div class="info-card">
         <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v8"/><path d="M8 12h8"/></svg>
@@ -1045,7 +1056,7 @@ footer a {
     </div>
 
     <!-- What I Can Help With -->
-    <p class="card-group-label">What I Can Help With</p>
+    <h3 class="card-group-label">How I Help Expats</h3>
     <div class="card-grid">
       <div class="info-card">
         <svg class="icon" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
@@ -1175,6 +1186,7 @@ footer a {
   <div class="contact-container">
     <h2>Get in Touch</h2>
     <p>Ready to take the first step? Reach out for a free 15-minute consultation. I'd love to hear from you, wherever you are in the world.</p>
+    <p lang="pt-BR">Mora fora do Brasil? Sou counsellor profissional e ofereço aconselhamento online em português para brasileiros que vivem no exterior. A primeira conversa, de 15 minutos, é gratuita.</p>
     <form class="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" onsubmit="handleSubmit(event)">
       <input type="hidden" name="form-name" value="contact">
       <p class="form-hp">
